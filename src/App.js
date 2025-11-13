@@ -1,23 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import FilterList from './FilterList';
+import Form from './Form';
 
 function App() {
+  const names = ['Majeda', 'Rania', 'Hind', 'Amina'];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+       {/* <h1>Exercice Render Props</h1>
+      <FilterList
+        data={names}
+        render={(list) => (
+          <ul>
+            {list.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+        )}
+      />  */}
+      
+      <h1>Test du Formulaire</h1>
+      <Form />
     </div>
   );
 }
